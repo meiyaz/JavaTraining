@@ -88,3 +88,11 @@ nb-configuration.xml
 ## Miscellaneous
 ##############################
 *.log
+
+##############################
+## Bazel
+##############################
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+bazel-*/
